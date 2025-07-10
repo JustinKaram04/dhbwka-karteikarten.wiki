@@ -8,13 +8,13 @@ GitHub Pages bietet einen kostenlosen, stabilen Hosting-Service für statische S
 
 Wie läuft’s ab?
 
-*  Jeder Push auf den Main-Branch triggert automatisch eine GitHub Action, die:
+Jeder Push auf den Main-Branch triggert automatisch eine GitHub Action, die:
 
-> das Repository auscheckt,
+* das Repository auscheckt,
 
-> im Frontend-Ordner npm ci und npm run build -- --prod ausführt,
+* im Frontend-Ordner npm ci und npm run build -- --prod ausführt,
 
-> das erzeugte dist/-Verzeichnis auf dieselbe Branch deployed.
+* das erzeugte dist/-Verzeichnis auf dieselbe Branch deployed.
 
 * GitHub Pages serviert den Inhalt von dist/ unter https://justinkaram04.github.io/dhbwka-karteikarten/.
 
@@ -36,17 +36,17 @@ Render kombiniert native Docker-Unterstützung mit Zero-Downtime-Deploys und ein
 
 ### 1.2.1. Schritte zur Einrichtung:
 
-* Repository-Verknüpfung
+Repository-Verknüpfung:
 
-> Im Render-Dashboard neuen Web Service anlegen.
+* Im Render-Dashboard neuen Web Service anlegen.
 
-> GitHub-Repo und Main-Branch auswählen.
+* GitHub-Repo und Main-Branch auswählen.
 
-> Environment: Docker.
+* Environment: Docker.
 
-> Root Directory: backend (Kontext für Docker-Build).
+* Root Directory: backend (Kontext für Docker-Build).
 
-> Dockerfile Path: backend/Dockerfile.
+* Dockerfile Path: backend/Dockerfile.
 
 ### 1.2.2. Umgebungsvariablen
 
@@ -55,12 +55,18 @@ Render stellt nach Erstellen einer Managed-PostgreSQL-Instanz automatisch Host, 
 Zusätzlich setzen wir manuell:
 
 
-JWT_ACCESS_SECRET=<starkes-secret>
-JWT_REFRESH_SECRET=<starkes-secret>
-ACCESS_TOKEN_EXP=3600
-REFRESH_TOKEN_EXP=10000
-CLIENT_ORIGIN=https://justinkaram04.github.io
-NODE_ENV=production
+* JWT_ACCESS_SECRET=secret
+
+* JWT_REFRESH_SECRET=secret
+
+* ACCESS_TOKEN_EXP=3600
+
+* REFRESH_TOKEN_EXP=10000
+
+* CLIENT_ORIGIN=https://justinkaram04.github.io
+
+* NODE_ENV=production
+
 
 Diese Werte liest unser Backend via envalid aus und validiert sie beim Start.
 
