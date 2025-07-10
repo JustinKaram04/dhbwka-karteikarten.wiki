@@ -1,6 +1,6 @@
 **MatrNR: 4078886**
 
-# 1. Funktion: Anzeige, Bearbeitung und Verwaltung der Themen, Unterthemen und Karteikarten
+# 1. Anzeige, Bearbeitung und Verwaltung der Themen, Unterthemen und Karteikarten
 
 Im Rahmen des Projekts habe ich die Kernfunktion entwickelt, die es ermöglicht, Themen, Unterthemen (Subtopics) und Karteikarten (Flashcards) in der Anwendung anzuzeigen, zu erstellen, zu bearbeiten und zu löschen. Diese Funktion ist das Herzstück der gesamten Anwendung und bildet die Grundlage für die strukturierte Organisation und effiziente Nutzung der digitalen Karteikarten.
 
