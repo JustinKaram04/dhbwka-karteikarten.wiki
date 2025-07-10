@@ -18,13 +18,13 @@ Alle Komponenten kommunizieren über einen zentralen Service (GetDataService), d
 Die Anzeige und Bearbeitung ist dabei stets reaktiv: Änderungen am Datenbestand (wie Hinzufügen, Bearbeiten, Löschen) werden direkt und ohne Neuladen der Seite in der Benutzeroberfläche sichtbar.
 Ergänzende, gemeinsam genutzte Komponenten und Pipes:
 Um den Funktionsumfang zu erweitern und das User Interface zu vereinfachen, habe ich verschiedene wiederverwendbare Komponenten und Pipes entwickelt, die direkt in die oben genannten Funktionen integriert sind:
-* AddItemComponent
+* AddItemComponent:
 Ein universell einsetzbares Formular zum Hinzufügen neuer Themen, Unterthemen oder Karteikarten. Durch die Übergabe von Parametern lässt es sich flexibel für jede Ebene verwenden und sorgt für eine einheitliche UX beim Anlegen von Inhalten.
-* EditableCardComponent
+* EditableCardComponent:
 Diese Komponente stellt eine „Karte“ dar, die sowohl angezeigt als auch direkt bearbeitet werden kann. Sie ist die Grundlage für das intuitive Inline-Editing aller Objekte (egal ob Thema, Subtopic oder Flashcard).
-* SearchSortPipe
+* SearchSortPipe:
 Eine eigens entwickelte Angular-Pipe, die es ermöglicht, alle Listen (Themen, Unterthemen, Karten) komfortabel zu durchsuchen und zu sortieren. Sie unterstützt verschiedene Suchfelder und Sortierkriterien (z.B. nach Name, Datum, Lernfortschritt).
-* HeaderComponent
+* HeaderComponent:
 Der Header sorgt für die einheitliche Navigation, zeigt den aktuellen Status (z.B. Login), bietet Zugriff auf die Logout-Funktion, Navigation und den (optionalen) Dark Mode. Er ist in jeder Komponente eingebunden und somit ebenfalls Teil der Funktionsumsetzung.
 All diese Komponenten liegen im shared-Verzeichnis und werden in den Feature-Komponenten (features) gezielt eingebunden. Dadurch konnte ich den Code deutlich modularer, übersichtlicher und wartbarer gestalten.
 ### 1.2.2. Backend:
