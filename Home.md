@@ -1,1 +1,8 @@
-Welcome to the dhbwka-karteikarten wiki!
+Wilkommen zu unserer Doku!
+
+# Erläuterung der Grundstruktur:
+
+# Webdesign Analyse
+
+# Dokumentation Eigenleistungen
+
