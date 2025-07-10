@@ -104,3 +104,7 @@ Zentrales Skript im Root, das alle Abhängigkeiten installiert, Umgebungsvariabl
 * Node.js & npm:
 Wird für beide Teile benötigt.
 
+<img width="2400" height="700" alt="Gesamtarchitektur" src="https://github.com/user-attachments/assets/66d5ac8f-35df-40a8-844a-ba165ed921e0" />
+
+
+
