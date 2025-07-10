@@ -11,9 +11,11 @@ Dadurch lässt sich die Lernumgebung individuell und übersichtlich gestalten. B
 ## 1.2 Architektur und technische Umsetzung
 ### 1.2.1 Frontend:
 Die Umsetzung im Frontend erfolgte modular nach Angular-Best-Practices, um Wiederverwendbarkeit, Übersichtlichkeit und Wartbarkeit sicherzustellen. Die Anzeige und Bearbeitung der Daten erfolgt in eigenen Komponenten:
+
 * TopicsComponent für Themen
 * SubtopicsComponent für Unterthemen
 * FlashcardsListComponent für Karteikarten
+
 Alle Komponenten kommunizieren über einen zentralen Service (GetDataService), der sämtliche HTTP-Requests für das Abrufen, Anlegen, Bearbeiten und Löschen von Daten kapselt.
 Die Anzeige und Bearbeitung ist dabei stets reaktiv: Änderungen am Datenbestand (wie Hinzufügen, Bearbeiten, Löschen) werden direkt und ohne Neuladen der Seite in der Benutzeroberfläche sichtbar.
 Ergänzende, gemeinsam genutzte Komponenten und Pipes:
