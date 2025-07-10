@@ -8,10 +8,12 @@ Im Rahmen des Projekts habe ich die Kernfunktion entwickelt, die es ermöglicht,
 
 Meine Grundidee dabei war, die Daten nicht einfach nur als „flache Liste“ zu speichern, sondern klar gestaffelt und hierarchisch zu strukturieren:
 
-*Themengebiete (z.B. „Mathematik“, „Informatik“) bilden die oberste Ebene.
-*Jedes Thema enthält beliebig viele Unterthemen (z.B. „Algebra“, „Geometrie“).
+* Themengebiete (z.B. „Mathematik“, „Informatik“) bilden die oberste Ebene.
 
-*Jeder Unterpunkt kann wiederum eine eigene Sammlung von Karteikarten mit Frage und Antwort enthalten.
+* Jedes Thema enthält beliebig viele Unterthemen (z.B. „Algebra“, „Geometrie“).
+
+* Jeder Unterpunkt kann wiederum eine eigene Sammlung von Karteikarten mit Frage und Antwort enthalten.
+
 Dadurch lässt sich die Lernumgebung individuell und übersichtlich gestalten. Besonders wichtig war mir, dass die Nutzer ihre Inhalte einfach verwalten, flexibel anpassen und bei Bedarf löschen können.
 
 ## 1.2 Architektur und technische Umsetzung
