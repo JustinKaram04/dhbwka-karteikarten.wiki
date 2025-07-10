@@ -1,4 +1,3 @@
-# Dokumentation der Eigenleistung – Louis
 
 ## Inhaltsverzeichnis
 
