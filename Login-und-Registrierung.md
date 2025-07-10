@@ -53,7 +53,7 @@ Bei jedem API-Aufruf prüft eine Middleware automatisch die Gültigkeit des JWT-
 Alle Fehler werden klar behandelt und niemals werden sensible Informationen (wie Passworthashes, interne Stacktraces o.Ä.) an den Client übermittelt.
 Alle Anmelde- und Registrierungsversuche werden geloggt, um z.B. Brute-Force-Angriffe erkennen zu können.
 
-### 1.1.3 Wichtige Überlegungen beim Backend-Aufbau
+## ### 1.2. Wichtige Überlegungen beim Backend-Aufbau
 
 Beim Aufbau des Backends war mir wichtig, Sicherheit, Skalierbarkeit und Verständlichkeit zu kombinieren:
 * Die Entscheidung für Argon2 als Passwort-Hashing-Algorithmus fiel, weil es aktuell als einer der sichersten Algorithmen gilt (im Vergleich zu älteren wie bcrypt).
