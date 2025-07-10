@@ -4,9 +4,9 @@
 Im Rahmen des Projekts habe ich die Kernfunktion entwickelt, die es ermöglicht, Themen, Unterthemen (Subtopics) und Karteikarten (Flashcards) in der Anwendung anzuzeigen, zu erstellen, zu bearbeiten und zu löschen. Diese Funktion ist das Herzstück der gesamten Anwendung und bildet die Grundlage für die strukturierte Organisation und effiziente Nutzung der digitalen Karteikarten.
 ## 1.1 Idee und Zielsetzung
 Meine Grundidee dabei war, die Daten nicht einfach nur als „flache Liste“ zu speichern, sondern klar gestaffelt und hierarchisch zu strukturieren:
-•	Themengebiete (z.B. „Mathematik“, „Informatik“) bilden die oberste Ebene.
-•	Jedes Thema enthält beliebig viele Unterthemen (z.B. „Algebra“, „Geometrie“).
-•	Jeder Unterpunkt kann wiederum eine eigene Sammlung von Karteikarten mit Frage und Antwort enthalten.
+*       Themengebiete (z.B. „Mathematik“, „Informatik“) bilden die oberste Ebene.
+* 	Jedes Thema enthält beliebig viele Unterthemen (z.B. „Algebra“, „Geometrie“).
+* 	Jeder Unterpunkt kann wiederum eine eigene Sammlung von Karteikarten mit Frage und Antwort enthalten.
 Dadurch lässt sich die Lernumgebung individuell und übersichtlich gestalten. Besonders wichtig war mir, dass die Nutzer ihre Inhalte einfach verwalten, flexibel anpassen und bei Bedarf löschen können.
 ## 1.2 Architektur und technische Umsetzung
 ### 1.2.1 Frontend:
