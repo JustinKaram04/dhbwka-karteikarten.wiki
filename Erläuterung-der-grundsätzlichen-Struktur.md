@@ -33,6 +33,9 @@ TypeORM dient als ORM für die Anbindung an eine MySQL-Datenbank.
 * routes/: Routen-Definitionen für API-Endpunkte (z.B. /auth, /topics, /flashcards).
 * config/: Konfigurationen, z.B. für Umgebungsvariablen und Datenbank-Settings.
 
+<img width="1000" height="600" alt="Backend ordentliche ausruestung" src="https://github.com/user-attachments/assets/7e9b51b4-a975-4218-afdc-91195e3b8e3f" />
+
+
 # 2. Frontend (/frontend)
 
 ## 2.1. Genutzte Frameworks & Bibliotheken:
@@ -48,6 +51,8 @@ TypeORM dient als ORM für die Anbindung an eine MySQL-Datenbank.
 
 Das Frontend basiert auf Angular (TypeScript). Die Komponenten sind nach Best Practices modular aufgebaut, um die Wartbarkeit und Skalierbarkeit der App zu verbessern.
 Die drei wichtigsten Hauptverzeichnisse innerhalb von src/app/ sind:
+
+<img width="350" height="450" alt="Frontend Kompo" src="https://github.com/user-attachments/assets/1714d44d-8b48-4acb-959a-953ea03c82a1" />
 
 ### 2.2.1. core/
 
