@@ -91,9 +91,11 @@ shared wird projektweit genutzt, um Redundanzen zu vermeiden und ein einheitlich
 # 3. Gemeinsame Tools/Konfiguration
 
 * Docker / Docker Compose:
-* Wird für die lokale Entwicklungsumgebung und das Setup der Datenbank genutzt. Optional kann das Backend auch containerisiert gestartet werden.
+Wird für die lokale Entwicklungsumgebung und das Setup der Datenbank genutzt. Optional kann das Backend auch containerisiert gestartet werden.
+
 * Setup-Skript:
-* Zentrales Skript im Root, das alle Abhängigkeiten installiert, Umgebungsvariablen vorbereitet und (optional) alle Services startet.
+Zentrales Skript im Root, das alle Abhängigkeiten installiert, Umgebungsvariablen vorbereitet und (optional) alle Services startet.
+
 * Node.js & npm:
-* Wird für beide Teile benötigt.
+Wird für beide Teile benötigt.
 
