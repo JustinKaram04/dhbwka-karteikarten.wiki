@@ -13,6 +13,11 @@ Anhand dieser Screenshots betrachten wir Struktur, Layout, Interaktions  und Ges
 * Feedback & Dynamik: Animationen und Interaktionsreaktionen, z. B. dynamische Header-Höhe beim Scrollen.
 
 # 2. Analyse der Karteikarten-Übersichtsseite
+
+<img width="600" height="400" alt="2025-07-10_23h19_53" src="https://github.com/user-attachments/assets/25e441cf-df55-40e1-a10e-626289ab4822" />
+<img width="600" height="400" alt="2025-07-10_23h15_48" src="https://github.com/user-attachments/assets/43f3cd89-a510-45c7-85c6-49c23f35f96c" />
+
+
 ## 2.1 Informationsstruktur & Layout
 
 Die Übersichtsseite ist klar in mehrere Bereiche gegliedert:
@@ -45,6 +50,12 @@ Diese klare Aufteilung unterstützt das Gesetz der Nähe (Verwandtes steht beiei
 * Themenschalter wechselt zwischen :root  und .dark Variablen, zeigt Kaskadierung und Variablen-Konzept.
 
 # 3. Analyse des Lernmodus
+
+
+<img width="600" height="400" alt="2025-07-10_23h20_06" src="https://github.com/user-attachments/assets/df71bad6-8735-49e7-a13e-6d5c2a780925" />
+<img width="600" height="400" alt="2025-07-10_23h20_17" src="https://github.com/user-attachments/assets/8c54beb0-b70d-477c-8e3f-3f67f6fd7e1c" />
+
+
 ## 3.1 Seitenaufbau & Positionierung
 * Back Button oben links bleibt fixiert und ermöglicht Rückkehr zur Übersicht.
 * Drei Spalten Layout: Linke/navigationspfeil, mittlere Karte, rechte/navigationspfeil, realisiert über Flexbox mit gleicher Verteilung.
